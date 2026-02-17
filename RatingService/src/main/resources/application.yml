@@ -1,0 +1,12 @@
+spring:
+  mongodb:
+    database: Microservices
+    uri: mongodb://localhost:27017
+  config:
+    import: configserver:http://localhost:8085
+
+server:
+  port: 8083
+
+
+
